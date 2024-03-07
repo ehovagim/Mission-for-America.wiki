@@ -74,7 +74,6 @@
 
 [Conclusion 72](#_1v1yuxt)
 
-The Reconstruction Finance Corporation
 
 # Introduction
 
