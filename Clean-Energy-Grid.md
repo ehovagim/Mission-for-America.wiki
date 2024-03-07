@@ -32,14 +32,14 @@ The primary goal of this mission is to get the U.S. to 100% clean power by 2035.
 
 The specific goals of this national mission are to:
 
-- - Retire all of America’s more than 3,400 fossil fuel-burning power plants by 2035.<sup><sup>[\[3\]](#footnote-3)</sup></sup>
-    - Build new clean electric power generation capacity — not only to replace decommissioned fossil fuel plants, but also to provide enough additional energy to power the nation’s post-transition economy — which may require doubling the size of the power grid.
-    - Reset the primary objective of federal energy regulations to that of creating a stable, reliable, and 100% clean power grid.
-    - Build adequate additional long-distance, high-voltage power transmission lines to create a truly national grid that can move power in required quantities to where it is needed.
-    - Build adequate short-distance transmission capacity to accommodate new power generation sources and higher levels of power demand, from both commercial and residential users.
-    - Develop and deploy next-generation energy technologies such as small modular nuclear reactors and enhanced geothermal energy.
-    - Scale up domestic wind and solar industries, to ensure energy independence, to earn export income, and to provide good jobs for American workers.
-    - Build small and large-scale storage capacity to create a stable and reliable grid that will include large quantities of intermittent renewable power sources.
+- Retire all of America’s more than 3,400 fossil fuel-burning power plants by 2035.<sup><sup>[\[3\]](#footnote-3)</sup></sup>
+- Build new clean electric power generation capacity — not only to replace decommissioned fossil fuel plants, but also to provide enough additional energy to power the nation’s post-transition economy — which may require doubling the size of the power grid.
+- Reset the primary objective of federal energy regulations to that of creating a stable, reliable, and 100% clean power grid.
+- Build adequate additional long-distance, high-voltage power transmission lines to create a truly national grid that can move power in required quantities to where it is needed.
+- Build adequate short-distance transmission capacity to accommodate new power generation sources and higher levels of power demand, from both commercial and residential users.
+- Develop and deploy next-generation energy technologies such as small modular nuclear reactors and enhanced geothermal energy.
+- Scale up domestic wind and solar industries, to ensure energy independence, to earn export income, and to provide good jobs for American workers.
+- Build small and large-scale storage capacity to create a stable and reliable grid that will include large quantities of intermittent renewable power sources.
 
 Achieving these goals will require a sweeping mobilization of the nation’s people, companies, and resources. It will also require shifts in public sentiment to allow support for a new nuclear power program, and to make it unacceptable for politically motivated actors to block needed renewable power generation and transmission projects.
 
@@ -89,11 +89,11 @@ At the same time, by taking the lead and being the first large country to compre
 
 As covered in the introductory chapters, the entire Mission for America is designed not only to reduce U.S. emissions but to contribute to the gargantuan task of the transition to a net-zero global economy. In the case of clean power, the U.S. will make several major contributions under this plan:
 
-- - Supply the equipment, materials, and management and consulting services to build long-distance high-voltage DC power lines.
-    - Supply the materials, technology, and management and consulting services to upgrade utility companies to be able to handle the electrical upgrade of the entire national economy.
-    - Supply the equipment, materials, and management and consulting services for clean energy.
-    - Build nuclear power plants, and provide management services and security for them.
-    - Pioneer next generation energy storage technologies that can be sold and deployed around the world.
+- Supply the equipment, materials, and management and consulting services to build long-distance high-voltage DC power lines.
+- Supply the materials, technology, and management and consulting services to upgrade utility companies to be able to handle the electrical upgrade of the entire national economy.
+- Supply the equipment, materials, and management and consulting services for clean energy.
+- Build nuclear power plants, and provide management services and security for them.
+- Pioneer next generation energy storage technologies that can be sold and deployed around the world.
 
 ## Why This Goal Is Possible
 
@@ -115,9 +115,9 @@ Nearly everywhere in the world, the power grids in a given area are run by a sin
 
 In some countries, power is delivered by state-owned monopolies, and, in others, by private companies which are usually heavily regulated by the state. The U.S. falls into the latter category. Electrical utilities in the U.S. fall into three categories:
 
-- - Private investor-owned utilities (IOUs)
-    - Publicly-owned utilities, usually owned by municipalities (POUs)
-    - Cooperatively-owned utilities, i.e. owned by customers.
+- Private investor-owned utilities (IOUs)
+- Publicly-owned utilities, usually owned by municipalities (POUs)
+- Cooperatively-owned utilities, i.e. owned by customers.
 
 All are regulated directly by the states in which they operate, and all are monopoly providers.
 
@@ -313,11 +313,11 @@ Regulators must give utilities and their communities clear incentives to invest 
 
 The following explanation of our proposed Clean Energy Standard is divided into five parts:
 
-- - Define and lay out the program’s goals.
-    - Make the case for the energy sources that should qualify for the standard.
-    - Specify the best practices and policies that need to be implemented alongside a CES.
-    - Specify the executive branch actions that will guarantee successful implementation of the CES.
-    - Specify how the Reconstruction Finance Corporation will financially support utilities as they transition to a 100% clean energy grid.
+- Define and lay out the program’s goals.
+- Make the case for the energy sources that should qualify for the standard.
+- Specify the best practices and policies that need to be implemented alongside a CES.
+- Specify the executive branch actions that will guarantee successful implementation of the CES.
+- Specify how the Reconstruction Finance Corporation will financially support utilities as they transition to a 100% clean energy grid.
 
 What Is a Clean Energy Standard? Many versions of a CES have been proposed by policymakers and think tanks. A CES is a federal policy that requires utilities to work toward cleaner power and reach certain benchmarks by given dates. The benchmarks are often expressed as a percentage of a utility’s total energy generation that must come from clean sources.<sup><sup>[\[113\]](#footnote-113)</sup></sup> By requiring utilities to meet benchmarks on a timetable, the government can coordinate an energy transition that ensures that America meets its decarbonization goals.
 
@@ -333,12 +333,12 @@ Two exemplary CES proposals are the Evergreen Collaborative’s Roadmap to 100% 
 
 Defining Clean Energy. The 100% Clean Power Mission includes the following forms of energy production to be allowed under the CES:
 
-- - Solar
-    - Wind
-    - Hydroelectric
-    - Geothermal
-    - Nuclear
-    - Biomass
+- Solar
+- Wind
+- Hydroelectric
+- Geothermal
+- Nuclear
+- Biomass
 
 Source: U.S. Energy Information Administration. (2023, October 20). What is U.S. electricity generation by energy source? In Frequently Asked Questions. <https://www.eia.gov/tools/faqs/faq.php?id=427&t=3>
 
@@ -374,13 +374,13 @@ Create a trading market for “Clean Energy Credits” to permit flexibility and
 
 Mandate that every utility undertake a long-term “Decarbonization Pathway Study.” To accommodate the needs of utility companies during this transition, it’s essential to properly understand what their needs are. Congress should mandate that all utilities undergo a new comprehensive and long-term review and planning process — what we term a “Decarbonization Pathway Study” (DPS). Each utility will use its DPS to show how it plans to fulfill its CES obligations within the ten-year horizon while keeping rates reasonable for their customers. The DPS will include, but not be limited to:
 
-- - Expected demand increases over the length of the CES.
-    - Necessary transmission expansion.
-    - Consumer savings.
-    - Grid reliability.
-    - Environmental protection.
-    - Climate resilience.
-    - Necessary technology upgrades.
+- Expected demand increases over the length of the CES.
+- Necessary transmission expansion.
+- Consumer savings.
+- Grid reliability.
+- Environmental protection.
+- Climate resilience.
+- Necessary technology upgrades.
 
 Congress should also instruct utilities to create strategies that encourage and streamline the use of rooftop solar and other distributed energy technologies. Deploying more distributed energy sources on the grid results in a cheaper and more efficient pathway to achieving a 100% clean energy grid by reducing the need for utilities to make large capital investments in utility-scale energy generation and transmission projects. However, many utilities will need to undergo technical upgrades to integrate distributed energy generation sources onto the grid effectively. A utilities DPS report must clearly lay out what investments will be necessary for a utility to integrate distributed energy resources onto the local grid and how the utilities plan on implementing those investments.
 
@@ -404,12 +404,12 @@ The president’s political strategy must include the following actions at the v
 
 The president must convince the American people that phasing out fossil fuels in power generation and replacing them with clean power is essential to the nation’s survival, and one of the keys to renewed prosperity. The president must successfully force a national conversation about fossil fuel power generation which achieves following:
 
-- - Show that around a fourth of all US emissions come from power generation.
-    - Show the extent of illness caused among Americans and around the world by fossil fuel power generation.
-    - Show the math on how cheap power will be in a 100% clean power future once all the infrastructure has been built.
-    - Demonstrate how lucrative the global market for clean power is, including wind, solar, and nuclear, and show how the U.S. can become a leading exporter of those technologies.
-    - Show how far the U.S. has fallen behind other countries in implementing clean power.
-    - Demonstrate the economic harm and national weakness that will come from remaining almost entirely dependent on foreign companies for clean power technology.
+- Show that around a fourth of all US emissions come from power generation.
+- Show the extent of illness caused among Americans and around the world by fossil fuel power generation.
+- Show the math on how cheap power will be in a 100% clean power future once all the infrastructure has been built.
+- Demonstrate how lucrative the global market for clean power is, including wind, solar, and nuclear, and show how the U.S. can become a leading exporter of those technologies.
+- Show how far the U.S. has fallen behind other countries in implementing clean power.
+- Demonstrate the economic harm and national weakness that will come from remaining almost entirely dependent on foreign companies for clean power technology.
 
 Create the president’s 100% Clean Power team to oversee the transition process. In the case of other national missions in this plan, the primary leader and team with responsibility for the mission is located within the Reconstruction Finance Corporation. In the case of clean power, however, the problem is so political and requires participation from so many federal agencies and states, that we call for a team reporting directly to the president with members representing the FERC, DOE, USDA, DOI, RFC, key states, utilities, RTOs, investors, and corporations. The inclusion of important stakeholders from across the political spectrum, including those from state and local government agencies, is what separates the president’s 100% Clean Power team from the team at the RFC.
 
@@ -455,11 +455,11 @@ At the turn of the millennium, the National Academy of Engineering prompted a gr
 
 The urgent need to transition to 100% clean power has exposed even greater weaknesses and bottlenecks with the U.S. power grid — and with our current capacity as a nation to improve it. Switching to clean power will require a huge number of new changes and additions to the grid in every community including the following:
 
-- - Adding new power generation facilities, such as wind and solar farms — both large and small — in countless communities everywhere in the country.
-    - Adding utility-scale storage facilities that draw power from the grid when there is a surplus and feed it to the grid when it’s needed.
-    - Adding new technology to every home and building to allow small-scale storage to be integrated into the grid (e.g., EV batteries that accept surplus power and help power the grid when there is a deficit) as well as allowing the smart regulation of appliances.<sup><sup>[\[139\]](#footnote-139)</sup></sup>
-    - Adding higher-capacity power lines to homes, buildings, parking lots, factories, and transport depots to handle increased demand for electricity — for example, the need to charge EVs at home, or fleets of electric trucks at warehouses.
-    - Adding long-distance transmission lines to carry power from areas where wind and solar are abundant to areas where energy demand is high — for example from the wind farms of Texas and Oklahoma to the Upper Midwest and Southeast.
+- Adding new power generation facilities, such as wind and solar farms — both large and small — in countless communities everywhere in the country.
+- Adding utility-scale storage facilities that draw power from the grid when there is a surplus and feed it to the grid when it’s needed.
+- Adding new technology to every home and building to allow small-scale storage to be integrated into the grid (e.g., EV batteries that accept surplus power and help power the grid when there is a deficit) as well as allowing the smart regulation of appliances.<sup><sup>[\[139\]](#footnote-139)</sup></sup>
+- Adding higher-capacity power lines to homes, buildings, parking lots, factories, and transport depots to handle increased demand for electricity — for example, the need to charge EVs at home, or fleets of electric trucks at warehouses.
+- Adding long-distance transmission lines to carry power from areas where wind and solar are abundant to areas where energy demand is high — for example from the wind farms of Texas and Oklahoma to the Upper Midwest and Southeast.
 
 This section focuses on transmission capacity, which includes both long-distance transmission lines that carry power across the country, as well as short-distance transmission lines which carry power from local substations to homes, or that connect a solar farm to the grid.
 
@@ -467,9 +467,9 @@ Most utilities are not adequately keeping up with demand for upgrading local del
 
 Utilities are also under investing in Grid Enhancing Technologies (GETs). GETs are a variety of strategies, systems, and technologies used to increase the efficiency, reliability, and resilience of the electric grid. They help manage power flow, reduce congestion, and make it easier to integrate clean energy sources onto the power grid.<sup><sup>[\[140\]](#footnote-140)</sup></sup> Equipping existing transmission lines with certain types of GETs will enable more power to pass through existing lines.<sup><sup>[\[141\]](#footnote-141)</sup></sup> This will reduce the need for new transmission lines and could potentially save billions of dollars over the duration of the Mission for America.<sup><sup>[\[142\]](#footnote-142)</sup></sup> The federal government can help provide financial and technical assistance to utilities to facilitate more investment into GETs. A few examples of GETs include:
 
-- - Dynamic-Line Ratings,<sup><sup>[\[143\]](#footnote-143)</sup></sup>
-    - Advanced Power Flow Controls,<sup><sup>[\[144\]](#footnote-144)</sup></sup>
-    - Flexible AC Transmission Systems (FACTS),<sup><sup>[\[145\]](#footnote-145)</sup></sup>
+- Dynamic-Line Ratings,<sup><sup>[\[143\]](#footnote-143)</sup></sup>
+- Advanced Power Flow Controls,<sup><sup>[\[144\]](#footnote-144)</sup></sup>
+- Flexible AC Transmission Systems (FACTS),<sup><sup>[\[145\]](#footnote-145)</sup></sup>
 
 For a different set of reasons, the nation currently appears to be incapable of building new long-distance, high-capacity power lines and short-distance power lines to connect new power generation or utility-scale storage facilities to the grid. These are absolutely essential to advance the nation toward 100% clean power.
 
@@ -564,10 +564,10 @@ Use existing rights-of-way to build new transmission lines. One area of transmis
 
 The DOE should proactively use expanded Section 1222 power to start building out new lines. After Congress authorizes a new expanded jurisdiction for Section 1222, the executive branch must act. If the federal government finds that a particular transmission route will bring substantial economic or decarbonization benefits, but no private developer expresses interest, then the DOE should use its expanded authority to begin building out new lines independently. In these instances, the DOE and the FERC can cooperate to expedite the permitting process and ensure that lines are built as quickly as possible. Since the lines must be initiated and built by the DOE, but can be approved only by the FERC, the two must coordinate closely. The initial lines chosen for the 1222 process should:
 
-- - Enable a utility or utilities that uses the new lines to comply with CES.
-    - Connect consumers to lower-cost, renewable generation.
-    - Improve grid reliability.
-    - Be too expensive or complex for a private developer to undertake on their own.
+- Enable a utility or utilities that uses the new lines to comply with CES.
+- Connect consumers to lower-cost, renewable generation.
+- Improve grid reliability.
+- Be too expensive or complex for a private developer to undertake on their own.
 
 A long-distance line connecting wind generation in the Midwest to an urban area in the Northeast, for example, would be practically impossible for a private developer to finance on their own. Financial support from the DOE would be crucial to realizing the project. If no private developers are willing to undertake these kinds of projects, even as part of a public-private partnership, then the DOE needs to have the authority and the capacity to complete them itself.
 
@@ -913,10 +913,10 @@ The energy storage industry has already seen considerable growth in the deployme
 
 While the progress of the energy storage industry holds promise, the federal government needs to put its foot on the accelerator for the industry to be able to meet our decarbonization goals. Four major roadblocks stand in the way of widespread deployment of new short-duration energy storage capacity:
 
-- - High costs.
-    - Preparing EVs and utilities for bidirectional charging.
-    - Uneven geographic distribution of storage capacity.
-    - Supply chain constraints.
+- High costs.
+- Preparing EVs and utilities for bidirectional charging.
+- Uneven geographic distribution of storage capacity.
+- Supply chain constraints.
 
 Though costs have declined in recent years, the high price of short-duration energy storage is an obstacle to its widespread adoption. In 2021, the cost of residential and utility battery packs declined by 10% and 13% respectively.<sup><sup>[\[231\]](#footnote-231)</sup></sup> Yet, in most parts of the country, the cost of renewables combined with storage is still not competitive with the cost of natural gas. When will clean energy storage costs become competitive? The answer depends on the type and variety of renewables on the grid, transmission capacity, and the presence of alternative forms of dispatchable energy to address the intermittency problem. The final goal of our policies, as with the transmission sector and for total renewable deployment is not a concrete number. The only genuinely correct national renewable energy and storage goal is “more.” The aim is to bring costs as low as possible to ensure that battery storage technology is widely accessible to both utilities and private citizens across the country, and to make sure that our renewable and clean energy goals are met within 10 years.
 
@@ -930,8 +930,8 @@ Federal policy will need to make sure that short-duration energy storage is depl
 
 Two major roadblocks stand in the way of the widespread deployment of new seasonal energy storage capacity:
 
-- - Making seasonal storage economically viable during periods of inactivity.
-    - Accelerating the commercialization of new technologies.
+- Making seasonal storage economically viable during periods of inactivity.
+- Accelerating the commercialization of new technologies.
 
 The first problem is that seasonal storage owners will need support to remain economically viable during potentially long periods of inactivity. The economics of operating a seasonal storage facility will vary greatly, depending on the length of time and the frequency of access to the storage. Seasonal storage will primarily be used during the winter months and during rare episodes of high demand at other times of the year. At all other times, storage facilities will not sell power, but will still need to be maintained and ready for immediate use. This means that considerable expenses will need to be incurred to keep storage facilities operational, but they will only be able to sell their energy during select times. Just how often these plants are operational will vary from year to year and region to region, adding even more uncertainty for storage owners. These unknowns could make it very difficult for seasonal storage facilities to remain operational relying on energy markets alone.
 
